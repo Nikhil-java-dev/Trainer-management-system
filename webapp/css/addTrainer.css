@@ -1,0 +1,137 @@
+:root {
+    --bg-dark: #0a0f1c;        /* Deepest Navy */
+    --card-dark: #151c2c;      /* Dashboard Card Navy */
+    --accent-cyan: #00f2ea;    /* Signature Neon Cyan */
+    --text-white: #ffffff;
+    --text-muted: #94a3b8;
+    --border-color: rgba(255, 255, 255, 0.08);
+}
+
+body {
+    background-color: var(--bg-dark);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    color: var(--text-white);
+}
+
+/* Back Button */
+.top-nav {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+}
+
+.btn-back {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.btn-back:hover {
+    color: var(--accent-cyan);
+}
+
+/* Registration Card */
+.registration-card {
+    background-color: var(--card-dark);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 3rem;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    background: rgba(0, 242, 234, 0.1);
+    color: var(--accent-cyan);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    font-size: 1.5rem;
+    border: 1px solid rgba(0, 242, 234, 0.3);
+}
+
+.form-heading {
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-bottom: 0.2rem;
+}
+
+.form-subtext {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+/* Input Styling for Dark Mode */
+.form-control {
+    background-color: rgba(255, 255, 255, 0.03) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-white) !important;
+    border-radius: 10px;
+}
+
+.form-control:focus {
+    border-color: var(--accent-cyan) !important;
+    box-shadow: 0 0 0 4px rgba(0, 242, 234, 0.1) !important;
+}
+
+.form-floating label {
+    color: var(--text-muted) !important;
+}
+
+.form-floating > .form-control:focus ~ label,
+.form-floating > .form-control:not(:placeholder-shown) ~ label {
+    color: var(--accent-cyan) !important;
+}
+
+/* Submit Button with Shooting Glow */
+.submit-btn {
+    background-color: var(--text-muted);
+    color: #000;
+    border: none;
+    border-radius: 10px;
+    padding: 14px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 20px rgba(0, 242, 234, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 35px rgba(0, 242, 234, 0.4);
+    filter: brightness(1.0s);
+    background-color: var(--accent-cyan);
+}
+
+.submit-btn::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -100%;
+    width: 50%;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: rotate(25deg);
+    transition: 0.6s;
+}
+
+.submit-btn:hover::after {
+    left: 150%;
+}
